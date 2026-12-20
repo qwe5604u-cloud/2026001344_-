@@ -1,0 +1,241 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Pretendard", "Malgun Gothic", sans-serif;
+  color: #111;
+  background: #fff;
+}
+
+ol { list-style: none; }
+img { display: block; }
+
+
+#wrap {
+  width: 1440px;
+  margin: 0 auto;
+}
+
+
+#nav {
+  position: relative;
+  height: 70px;
+  background: #fff;
+  border-bottom: 1px solid #e0e0e0;
+  font-size: 13px;
+  color: #555;
+}
+.nav-left {
+  position: absolute;
+  left: 48px;
+  top: 26px;
+}
+.nav-line {
+  position: absolute;
+  left: 720px;
+  top: 23px;
+  width: 1px;
+  height: 24px;
+  background: #cfcfcf;
+}
+.nav-right {
+  position: absolute;
+  left: 768px;
+  top: 26px;
+}
+
+
+
+#hero {
+  position: relative;
+  height: 640px;
+  background: linear-gradient(#f8f8f8, #e4e4e4);
+}
+#hero h1 {
+  position: absolute;
+  left: 100px;
+  top: 120px;
+  font-size: 88px;
+  font-weight: 200;
+  line-height: 1.05;
+  color: #9a9a9a;
+}
+.badge {
+  position: absolute;
+  left: 100px;
+  top: 350px;
+  padding: 10px 30px;
+  background: #5a5a5a;
+  color: #fff;
+  font-size: 14px;
+  letter-spacing: 4px;
+}
+.hero-img {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 920px;
+}
+
+
+
+#profile {
+  position: relative;
+  height: 860px;
+  background: linear-gradient(#e4e4e4, #d6d6d6);
+}
+.portrait {
+  position: absolute;
+  left: 470px;
+  top: 40px;
+  width: 500px;
+}
+.name {
+  position: absolute;
+  left: 100px;
+  top: 640px;
+  font-size: 30px;
+  font-weight: 600;
+}
+.born {
+  position: absolute;
+  left: 100px;
+  top: 685px;
+  font-size: 20px;
+  color: #777;
+}
+.bio {
+  position: absolute;
+  left: 100px;
+  top: 735px;
+  width: 1240px;
+  font-size: 15px;
+  line-height: 32px;
+  color: #444;
+  text-align: justify;
+}
+
+
+
+.product {
+  position: relative;
+  height: 653px;
+  background-repeat: no-repeat;
+  background-size: 1440px 653px;
+}
+#pixel   { background-image: url("img/pixel-bg.png"); }
+#balmuda { background-image: url("img/balmuda-bg.png"); }
+#ipod    { background-image: url("img/ipod-bg.png"); }
+#imac    { background-image: url("img/imac-bg.png"); }
+#cube    { background-image: url("img/cube-bg.png"); }
+
+
+.p-name {
+  position: absolute;
+  left: 100px;
+  top: 80px;
+  font-size: 56px;
+  font-weight: 300;
+  color: #333;
+}
+
+.p-year {
+  position: absolute;
+  left: 100px;
+  top: 155px;
+  font-size: 52px;
+  font-weight: 700;
+  color: #111;
+}
+.p-img {
+  position: absolute;
+}
+
+
+#pixel .p-img { right: 70px; top: 200px; width: 620px; }
+
+
+#balmuda .p-name,
+#balmuda .p-year { left: auto; right: 100px; text-align: right; }
+#balmuda .p-img { left: 140px; top: 190px; width: 420px; }
+
+
+#ipod .p-img { right: 100px; top: 230px; width: 640px; }
+
+
+#imac .p-img { left: 90px; top: 245px; width: 560px; }
+
+
+#cube .p-img { left: 140px; top: 235px; width: 700px; }
+
+
+
+#principles {
+  height: 2900px;
+  padding-top: 220px;
+  background: #fff;
+  text-align: center;
+}
+.lovefrom {
+  font-family: "Playfair Display", "Times New Roman", serif;
+  font-weight: 900;
+  font-size: 128px;
+  line-height: 1;
+}
+.pr-title {
+  margin-top: 56px;
+  font-size: 32px;
+  font-weight: 600;
+  color: #555;
+}
+.pr-title span { font-weight: 300; }
+.pr-sub {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #888;
+}
+
+
+.pr-list {
+  width: 900px;
+  margin: 90px auto 0;
+}
+.pr-list li { margin-bottom: 80px; }
+.pr-list h3 {
+  font-size: 26px;
+  font-weight: 700;
+}
+.pr-list .ko {
+  margin-top: 4px;
+  font-size: 20px;
+  font-weight: 500;
+}
+.pr-list li p {
+  margin-top: 12px;
+  font-size: 15px;
+  line-height: 28px;
+  color: #555;
+}
+.pr-list li p.ko {
+  margin-top: 4px;
+  font-size: 20px;
+  color: #111;
+}
+
+
+
+#footer {
+  height: 315px;
+  background: #8d8d8d;
+  text-align: center;
+}
+#footer p {
+  line-height: 315px;
+  font-size: 40px;
+  font-weight: 300;
+  letter-spacing: 2px;
+  color: #fff;
+}
